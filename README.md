@@ -58,6 +58,9 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **022** | [`Desafio-022.py`](./Desafio-022.py) | Análise de texto completo com manipulação de maiúsculas, minúsculas e contagem com `.split()`. |
 | **023** | [`Desafio-023.py`](./Desafio-023.py) | Separação de dígitos de um número (unidade, dezena, centena, milhar) com operadores inteiros. |
 | **024** | [`Desafio-024.py`](./Desafio-024.py) | Verificação das primeiras letras de uma string com fatiamento e `.upper()`. |
+| **025** | [`Desafio-025.py`](./Desafio-025.py) | Verificação de ocorrência de substring em nome utilizando o operador `in`. |
+| **026** | [`Desafio-026.py`](./Desafio-026.py) | Análise de primeira e última ocorrência de caractere com `.count()`, `.find()` e `.rfind()`. |
+| **027** | [`Desafio-027.py`](./Desafio-027.py) | Identificação do primeiro e último nome de uma pessoa com fatiamento de lista e índice negativo `[-1]`. |
 
 ---
 
