@@ -8,7 +8,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 
 ## 🗺️ Trilha de Aprendizado
 
-- **Mundo 1: Fundamentos** 🚀 *(Em andamento)*
+- **Mundo 1: Fundamentos** ✅ *(CONCLUÍDO COM SUCESSO! 🏆)*
   - Primeiros comandos e saídas de dados
   - Interação com o usuário e variáveis
   - Tipos primitivos e conversão de dados (`int`, `float`, `bool`, `str`)
@@ -17,10 +17,11 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
   - Manipulação de texto (strings)
   - Estruturas condicionais simples e compostas (`if` / `else`)
 
-- **Mundo 2: Estruturas de Controle** ⏳ *(Próximo nível)*
-  - Condições aninhadas (`elif`)
-  - Estruturas de repetição (`for` e `while`)
-  - Interrupção de fluxo (`break`)
+- **Mundo 2: Estruturas de Controle** 🚀 *(Próximo nível)*
+  - Condições aninhadas (`if`, `elif`, `else`)
+  - Estrutura de repetição `for` (iterações controladas)
+  - Estrutura de repetição `while` (laços indeterminados e validações)
+  - Interrupção de fluxo com `break` e `continue`
 
 - **Mundo 3: Estruturas Compostas** ⏳ *(Futuro)*
   - Tuplas, Listas e Dicionários
@@ -30,7 +31,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 
 ---
 
-## 🏆 Desafios Resolvidos (Mundo 1)
+## 🏆 Desafios Resolvidos (Mundo 1 Completo: 001 ao 035)
 
 | Desafio | Arquivo | Descrição |
 |:---:|:---:|:---|
@@ -67,6 +68,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **031** | [`Desafio-031.py`](./Desafio-031.py) | Cálculo diferenciado de custo de passagem por quilômetro rodado via condição composta. |
 | **032** | [`Desafio-032.py`](./Desafio-032.py) | Validação de ano bissexto combinando operadores lógicos `and` e `or`. |
 | **033** | [`Desafio-033.py`](./Desafio-033.py) | Análise lógica de maior e menor valor entre três números com estruturas condicionais. |
+| **034** | [`Desafio-034.py`](./Desafio-034.py) | Cálculo de aumentos salariais múltiplos com limites condicionais (10% e 15%). |
+| **035** | [`Desafio-035.py`](./Desafio-035.py) | Análise da condição de existência de um triângulo com regra de desigualdade geométrica. |
 
 ---
 
