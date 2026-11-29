@@ -1,3 +1,7 @@
 # .gitignore para evitar subir arquivos pesados de áudio pro GitHub
 *.mp3
 *.wav
+
+# Pastas e arquivos privados que não devem ir para o GitHub
+Projeto-000.py/
+[Pp]rojeto-000*

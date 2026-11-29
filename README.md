@@ -65,6 +65,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **029** | [`Desafio-029.py`](./Desafio-029.py) | Radar eletrônico com cálculo de multa proporcional por excesso de velocidade. |
 | **030** | [`Desafio-030.py`](./Desafio-030.py) | Verificação de número PAR ou ÍMPAR utilizando o operador resto da divisão (`% 2`). |
 | **031** | [`Desafio-031.py`](./Desafio-031.py) | Cálculo diferenciado de custo de passagem por quilômetro rodado via condição composta. |
+| **032** | [`Desafio-032.py`](./Desafio-032.py) | Validação de ano bissexto combinando operadores lógicos `and` e `or`. |
+| **033** | [`Desafio-033.py`](./Desafio-033.py) | Análise lógica de maior e menor valor entre três números com estruturas condicionais. |
 
 ---
 
