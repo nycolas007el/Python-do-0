@@ -63,6 +63,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **027** | [`Desafio-027.py`](./Desafio-027.py) | Identificação do primeiro e último nome de uma pessoa com fatiamento de lista e índice negativo `[-1]`. |
 | **028** | [`Desafio-028.py`](./Desafio-028.py) | Jogo da adivinhação com geração de número aleatório via `randint()` e validação condicional. |
 | **029** | [`Desafio-029.py`](./Desafio-029.py) | Radar eletrônico com cálculo de multa proporcional por excesso de velocidade. |
+| **030** | [`Desafio-030.py`](./Desafio-030.py) | Verificação de número PAR ou ÍMPAR utilizando o operador resto da divisão (`% 2`). |
+| **031** | [`Desafio-031.py`](./Desafio-031.py) | Cálculo diferenciado de custo de passagem por quilômetro rodado via condição composta. |
 
 ---
 
