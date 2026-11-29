@@ -42,6 +42,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **003** | [`Mundo-2-Python/Desafio-003.py`](./Mundo-2-Python/Desafio-003.py) | Comparação entre dois números inteiros com estruturas condicionais aninhadas. |
 | **004** | [`Mundo-2-Python/Desafio-004.py`](./Mundo-2-Python/Desafio-004.py) | Análise de alistamento militar com cálculo de prazo e projeção de ano de alistamento. |
 | **005** | [`Mundo-2-Python/Desafio-005.py`](./Mundo-2-Python/Desafio-005.py) | Cálculo de média semestral com faixas condicionais (Aprovado, Recuperação e Reprovado). |
+| **006** | [`Mundo-2-Python/Desafio-006.py`](./Mundo-2-Python/Desafio-006.py) | Classificação de atletas por faixa etária em categorias da Confederação de Natação. |
+| **007** | [`Mundo-2-Python/Desafio-007.py`](./Mundo-2-Python/Desafio-007.py) | Análise e classificação geométrica de triângulos (Equilátero, Isósceles e Escaleno). |
 
 ---
 
