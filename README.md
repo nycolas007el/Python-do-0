@@ -38,6 +38,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | Desafio | Arquivo | Descrição |
 |:---:|:---:|:---|
 | **001** | [`Mundo-2-Python/Desafio-001.py`](./Mundo-2-Python/Desafio-001.py) | Análise de aprovação de empréstimo bancário imobiliário com limite de 30% do salário. |
+| **002** | [`Mundo-2-Python/Desafio-002.py`](./Mundo-2-Python/Desafio-002.py) | Conversor de bases numéricas (Binário, Octal e Hexadecimal) com fatiamento `[2:]`. |
+| **003** | [`Mundo-2-Python/Desafio-003.py`](./Mundo-2-Python/Desafio-003.py) | Comparação entre dois números inteiros com estruturas condicionais aninhadas. |
 
 ---
 
