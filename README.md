@@ -46,6 +46,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **007** | [`Mundo-2-Python/Desafio-007.py`](./Mundo-2-Python/Desafio-007.py) | Análise e classificação geométrica de triângulos (Equilátero, Isósceles e Escaleno). |
 | **008** | [`Mundo-2-Python/Desafio-008.py`](./Mundo-2-Python/Desafio-008.py) | Cálculo de Índice de Massa Corporal (IMC) com conversão de cm para metros e faixas de peso. |
 | **009** | [`Mundo-2-Python/Desafio-009.py`](./Mundo-2-Python/Desafio-009.py) | Gerenciador de pagamentos com opções de desconto à vista, parcelamento e juros no cartão. |
+| **010** | [`Mundo-2-Python/Desafio-010.py`](./Mundo-2-Python/Desafio-010.py) | O clássico jogo do Jokenpô (Pedra, Papel e Tesoura) com animação temporizada via `sleep()`. |
 
 ---
 
