@@ -44,6 +44,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **005** | [`Mundo-2-Python/Desafio-005.py`](./Mundo-2-Python/Desafio-005.py) | Cálculo de média semestral com faixas condicionais (Aprovado, Recuperação e Reprovado). |
 | **006** | [`Mundo-2-Python/Desafio-006.py`](./Mundo-2-Python/Desafio-006.py) | Classificação de atletas por faixa etária em categorias da Confederação de Natação. |
 | **007** | [`Mundo-2-Python/Desafio-007.py`](./Mundo-2-Python/Desafio-007.py) | Análise e classificação geométrica de triângulos (Equilátero, Isósceles e Escaleno). |
+| **008** | [`Mundo-2-Python/Desafio-008.py`](./Mundo-2-Python/Desafio-008.py) | Cálculo de Índice de Massa Corporal (IMC) com conversão de cm para metros e faixas de peso. |
+| **009** | [`Mundo-2-Python/Desafio-009.py`](./Mundo-2-Python/Desafio-009.py) | Gerenciador de pagamentos com opções de desconto à vista, parcelamento e juros no cartão. |
 
 ---
 

@@ -11,13 +11,11 @@
 n1 = float(input("Digite o valor de uma reta : ")) 
 n2 = float(input("Digite o valor de outra reta : "))
 n3 = float(input("Digite o valor de mais uma reta : "))
-if n1 + n2 > n3 and n3 + n1 > n2 and n3 + n2 > n1:
-    print("As retas podem formar um triângulo: ", end="")
-    if n1 == n2 == n3:
-        print("EQUILÁTERO!")
-    elif n1 != n2 and n1 != n3 and n2 != n3:
-        print("ESCALENO!")
-    else:
-        print("ISÓSCELES!")
-else:
-    print("As retas NÃO PODEM formar um triângulo!")
+if n1 + n2 >= n3 and n3 + n1 >= n2 and n3 + n2 >= n1:
+    print("As retas podem formar um triangulo")
+if n1 == n2 == n3 :
+    print("Seu triângulo é equilátero")
+elif n1 != n2 and n1 != n3 and n2 != n3 :
+    print("Seu triângulo é escaleno")
+else :
+    print("Seu triângulo é isósceles")
