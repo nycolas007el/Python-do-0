@@ -15,7 +15,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
   - Operadores aritméticos e ordem de precedência
   - Módulos e bibliotecas padrão (`math`, `random`) e externas (`pygame`)
   - Manipulação de texto (strings)
-  - Estruturas condicionais (`if` / `else`)
+  - Estruturas condicionais simples e compostas (`if` / `else`)
 
 - **Mundo 2: Estruturas de Controle** ⏳ *(Próximo nível)*
   - Condições aninhadas (`elif`)
@@ -61,6 +61,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **025** | [`Desafio-025.py`](./Desafio-025.py) | Verificação de ocorrência de substring em nome utilizando o operador `in`. |
 | **026** | [`Desafio-026.py`](./Desafio-026.py) | Análise de primeira e última ocorrência de caractere com `.count()`, `.find()` e `.rfind()`. |
 | **027** | [`Desafio-027.py`](./Desafio-027.py) | Identificação do primeiro e último nome de uma pessoa com fatiamento de lista e índice negativo `[-1]`. |
+| **028** | [`Desafio-028.py`](./Desafio-028.py) | Jogo da adivinhação com geração de número aleatório via `randint()` e validação condicional. |
+| **029** | [`Desafio-029.py`](./Desafio-029.py) | Radar eletrônico com cálculo de multa proporcional por excesso de velocidade. |
 
 ---
 
