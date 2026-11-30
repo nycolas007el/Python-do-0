@@ -47,6 +47,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **008** | [`Mundo-2-Python/Desafio-008.py`](./Mundo-2-Python/Desafio-008.py) | Cálculo de Índice de Massa Corporal (IMC) com conversão de cm para metros e faixas de peso. |
 | **009** | [`Mundo-2-Python/Desafio-009.py`](./Mundo-2-Python/Desafio-009.py) | Gerenciador de pagamentos com opções de desconto à vista, parcelamento e juros no cartão. |
 | **010** | [`Mundo-2-Python/Desafio-010.py`](./Mundo-2-Python/Desafio-010.py) | O clássico jogo do Jokenpô (Pedra, Papel e Tesoura) com animação temporizada via `sleep()`. |
+| **011** | [`Mundo-2-Python/Desafio-011.py`](./Mundo-2-Python/Desafio-011.py) | Contagem regressiva para queima de fogos com laço `for` reverso e temporizador `sleep()`. |
+| **012** | [`Mundo-2-Python/Desafio-012.py`](./Mundo-2-Python/Desafio-012.py) | Exibição otimizada de números pares no intervalo de 1 a 50 pulando de 2 em 2 com `range()`. |
 
 ---
 
@@ -84,7 +86,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **028** | [`Mundo-1-Python/Desafio-028.py`](./Mundo-1-Python/Desafio-028.py) | Jogo da adivinhação com geração de número aleatório via `randint()` e validação condicional. |
 | **029** | [`Mundo-1-Python/Desafio-029.py`](./Mundo-1-Python/Desafio-029.py) | Radar eletrônico com cálculo de multa proporcional por excesso de velocidade. |
 | **030** | [`Mundo-1-Python/Desafio-030.py`](./Mundo-1-Python/Desafio-030.py) | Verificação de número PAR ou ÍMPAR utilizando o operador resto da divisão (`% 2`). |
-| **031** | [`Mundo-1-Python/Desafio-031.py`](./Mundo-1-Python/Desafio-031.py) | Cálculo diferenciado de custo de passagem por quilômetro rodado via condição composta. |
+| **031** | [`Mundo-1-Python/Desafio-031.py`](./Mundo-1-Python/Desafio-031.py) | Cálculo diferenciado de custo de passagem por quilômetro rodado via condição específica. |
 | **032** | [`Mundo-1-Python/Desafio-032.py`](./Mundo-1-Python/Desafio-032.py) | Validação de ano bissexto combinando operadores lógicos `and` e `or`. |
 | **033** | [`Mundo-1-Python/Desafio-033.py`](./Mundo-1-Python/Desafio-033.py) | Análise lógica de maior e menor valor entre três números com estruturas condicionais. |
 | **034** | [`Mundo-1-Python/Desafio-034.py`](./Mundo-1-Python/Desafio-034.py) | Cálculo de aumentos salariais múltiplos com limites condicionais (10% e 15%). |
