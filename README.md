@@ -51,6 +51,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **012** | [`Mundo-2-Python/Desafio-012.py`](./Mundo-2-Python/Desafio-012.py) | Exibição otimizada de números pares no intervalo de 1 a 50 pulando de 2 em 2 com `range()`. |
 | **013** | [`Mundo-2-Python/Desafio-013.py`](./Mundo-2-Python/Desafio-013.py) | Acumulador com soma de todos os números ímpares múltiplos de três entre 1 e 500. |
 | **014** | [`Mundo-2-Python/Desafio-014.py`](./Mundo-2-Python/Desafio-014.py) | Tabuada v2.0 automatizada e compacta com laço de repetição `for`. |
+| **015** | [`Mundo-2-Python/Desafio-015.py`](./Mundo-2-Python/Desafio-015.py) | Leitura de seis números inteiros em laço `for` com acumulador condicional de valores pares. |
+| **016** | [`Mundo-2-Python/Desafio-016.py`](./Mundo-2-Python/Desafio-016.py) | Cálculo e exibição dos 10 primeiros termos de uma Progressão Aritmética (PA). |
 
 ---
 
