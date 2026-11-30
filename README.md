@@ -53,6 +53,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **014** | [`Mundo-2-Python/Desafio-014.py`](./Mundo-2-Python/Desafio-014.py) | Tabuada v2.0 automatizada e compacta com laço de repetição `for`. |
 | **015** | [`Mundo-2-Python/Desafio-015.py`](./Mundo-2-Python/Desafio-015.py) | Leitura de seis números inteiros em laço `for` com acumulador condicional de valores pares. |
 | **016** | [`Mundo-2-Python/Desafio-016.py`](./Mundo-2-Python/Desafio-016.py) | Cálculo e exibição dos 10 primeiros termos de uma Progressão Aritmética (PA). |
+| **017** | [`Mundo-2-Python/Desafio-017.py`](./Mundo-2-Python/Desafio-017.py) | Verificação de número primo analisando a quantidade total de divisores com laço `for`. |
+| **018** | [`Mundo-2-Python/Desafio-018.py`](./Mundo-2-Python/Desafio-018.py) | Detector de palíndromos com remoção de espaços e inversão textual com laço `for` reverso. |
 
 ---
 
