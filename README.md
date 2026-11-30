@@ -49,6 +49,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **010** | [`Mundo-2-Python/Desafio-010.py`](./Mundo-2-Python/Desafio-010.py) | O clássico jogo do Jokenpô (Pedra, Papel e Tesoura) com animação temporizada via `sleep()`. |
 | **011** | [`Mundo-2-Python/Desafio-011.py`](./Mundo-2-Python/Desafio-011.py) | Contagem regressiva para queima de fogos com laço `for` reverso e temporizador `sleep()`. |
 | **012** | [`Mundo-2-Python/Desafio-012.py`](./Mundo-2-Python/Desafio-012.py) | Exibição otimizada de números pares no intervalo de 1 a 50 pulando de 2 em 2 com `range()`. |
+| **013** | [`Mundo-2-Python/Desafio-013.py`](./Mundo-2-Python/Desafio-013.py) | Acumulador com soma de todos os números ímpares múltiplos de três entre 1 e 500. |
+| **014** | [`Mundo-2-Python/Desafio-014.py`](./Mundo-2-Python/Desafio-014.py) | Tabuada v2.0 automatizada e compacta com laço de repetição `for`. |
 
 ---
 
