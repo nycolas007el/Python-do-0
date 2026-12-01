@@ -58,6 +58,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **019** | [`Mundo-2-Python/Desafio-019.py`](./Mundo-2-Python/Desafio-019.py) | Contagem de maiores e menores de idade em um grupo de 7 pessoas com `datetime`. |
 | **020** | [`Mundo-2-Python/Desafio-020.py`](./Mundo-2-Python/Desafio-020.py) | Análise de maior e menor peso em sequência de 5 leituras usando laço `for`. |
 | **021** | [`Mundo-2-Python/Desafio-021.py`](./Mundo-2-Python/Desafio-021.py) | Analisador completo de grupo (média de idades, homem mais velho e contagem de mulheres). |
+| **022** | [`Mundo-2-Python/Desafio-022.py`](./Mundo-2-Python/Desafio-022.py) | Validação contínua de dados de entrada (`M` ou `F`) utilizando estrutura `while`. |
+| **023** | [`Mundo-2-Python/Desafio-023.py`](./Mundo-2-Python/Desafio-023.py) | Jogo da adivinhação v2.0 com loop `while` e contagem de tentativas até acertar. |
 
 ---
 
