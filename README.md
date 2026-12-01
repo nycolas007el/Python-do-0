@@ -57,6 +57,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **018** | [`Mundo-2-Python/Desafio-018.py`](./Mundo-2-Python/Desafio-018.py) | Detector de palíndromos com remoção de espaços e inversão textual com laço `for` reverso. |
 | **019** | [`Mundo-2-Python/Desafio-019.py`](./Mundo-2-Python/Desafio-019.py) | Contagem de maiores e menores de idade em um grupo de 7 pessoas com `datetime`. |
 | **020** | [`Mundo-2-Python/Desafio-020.py`](./Mundo-2-Python/Desafio-020.py) | Análise de maior e menor peso em sequência de 5 leituras usando laço `for`. |
+| **021** | [`Mundo-2-Python/Desafio-021.py`](./Mundo-2-Python/Desafio-021.py) | Analisador completo de grupo (média de idades, homem mais velho e contagem de mulheres). |
 
 ---
 
