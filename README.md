@@ -64,6 +64,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **025** | [`Mundo-2-Python/Desafio-025.py`](./Mundo-2-Python/Desafio-025.py) | Cálculo do fatorial de um número utilizando laço `while` regressivo. |
 | **026** | [`Mundo-2-Python/Desafio-026.py`](./Mundo-2-Python/Desafio-026.py) | Progressão Aritmética (PA) v2.0 exibindo os 10 primeiros termos com laço `while`. |
 | **027** | [`Mundo-2-Python/Desafio-027.py`](./Mundo-2-Python/Desafio-027.py) | Geração da Sequência de Fibonacci com `n` termos usando laço `while`. |
+| **028** | [`Mundo-2-Python/Desafio-028.py`](./Mundo-2-Python/Desafio-028.py) | Soma e contagem contínua de múltiplos valores utilizando condição de parada (flag `999`). |
+| **029** | [`Mundo-2-Python/Desafio-029.py`](./Mundo-2-Python/Desafio-029.py) | Tabuada v3.0 interativa que encerra automaticamente ao receber valor negativo. |
 
 ---
 
