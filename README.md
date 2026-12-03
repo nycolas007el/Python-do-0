@@ -66,6 +66,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **027** | [`Mundo-2-Python/Desafio-027.py`](./Mundo-2-Python/Desafio-027.py) | Geração da Sequência de Fibonacci com `n` termos usando laço `while`. |
 | **028** | [`Mundo-2-Python/Desafio-028.py`](./Mundo-2-Python/Desafio-028.py) | Soma e contagem contínua de múltiplos valores utilizando condição de parada (flag `999`). |
 | **029** | [`Mundo-2-Python/Desafio-029.py`](./Mundo-2-Python/Desafio-029.py) | Tabuada v3.0 interativa que encerra automaticamente ao receber valor negativo. |
+| **030** | [`Mundo-2-Python/Desafio-030.py`](./Mundo-2-Python/Desafio-030.py) | Jogo de Par ou Ímpar contínuo interrompido via `break` ao perder. |
+| **031** | [`Mundo-2-Python/Desafio-031.py`](./Mundo-2-Python/Desafio-031.py) | Análise demográfica de grupo (maiores de 18, homens e mulheres jovens) em loop `while`. |
 
 ---
 
