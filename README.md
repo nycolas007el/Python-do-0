@@ -62,6 +62,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **023** | [`Mundo-2-Python/Desafio-023.py`](./Mundo-2-Python/Desafio-023.py) | Jogo da adivinhação v2.0 com loop `while` e contagem de tentativas até acertar. |
 | **024** | [`Mundo-2-Python/Desafio-024.py`](./Mundo-2-Python/Desafio-024.py) | Menu interativo de operações matemáticas em loop `while` com bandeira booleana. |
 | **025** | [`Mundo-2-Python/Desafio-025.py`](./Mundo-2-Python/Desafio-025.py) | Cálculo do fatorial de um número utilizando laço `while` regressivo. |
+| **026** | [`Mundo-2-Python/Desafio-026.py`](./Mundo-2-Python/Desafio-026.py) | Progressão Aritmética (PA) v2.0 exibindo os 10 primeiros termos com laço `while`. |
+| **027** | [`Mundo-2-Python/Desafio-027.py`](./Mundo-2-Python/Desafio-027.py) | Geração da Sequência de Fibonacci com `n` termos usando laço `while`. |
 
 ---
 
