@@ -14,11 +14,13 @@ c =''
 while c.upper() != 'N' :
     n = int(input("Digite uma idade : "))
     m = str(input("Digite o sexo (M/F) : ")).upper()
-    if n >= 18:
-        q1 += 1
-    if m == 'M':
-        q2 += 1
+    if n >= 18 : 
+        q1+=1
+    if m == 'M' : 
+        q2+=1
     if m == 'F' and n < 20:
-        q3 += 1
+        q3+=1
+    else : 
+        print()
     c = str(input("Deseja continuar (S/N)? : "))
-print(f"Quantidade de pessoas com mais de 18 anos : {q1}\nQuantidade de homens : {q2}\nQuantidades de mulheres com menos de 20 anos : {q3}")
+print(f"\nQuantidade de pessoas com mais de 18 anos : {q1}\nQuantidade de homens : {q2}\nQuantidades de mulheres com menos de 20 anos : {q3}")

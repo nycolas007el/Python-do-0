@@ -6,7 +6,7 @@ n = 1
 while n >= 0 :
     n = int(input("Digite um número : "))
     if n<0 :
-        print()
+        print("FIM")
     else :
      print(f"{n} x 1 = {n*1}"\
           f"\n{n} x 2 = {n*2}"\

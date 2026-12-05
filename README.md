@@ -17,13 +17,13 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
   - Manipulação de texto (strings)
   - Estruturas condicionais simples e compostas (`if` / `else`)
 
-- **Mundo 2: Estruturas de Controle** 🚀 *(Em andamento)*
+- **Mundo 2: Estruturas de Controle** ✅ *(CONCLUÍDO COM SUCESSO! 🏆 - 33 Desafios)*
   - Condições aninhadas (`if`, `elif`, `else`)
   - Estrutura de repetição `for` (iterações controladas)
   - Estrutura de repetição `while` (laços indeterminados e validações)
   - Interrupção de fluxo com `break` e `continue`
 
-- **Mundo 3: Estruturas Compostas** ⏳ *(Futuro)*
+- **Mundo 3: Estruturas Compostas** 🚀 *(Próximo nível)*
   - Tuplas, Listas e Dicionários
   - Funções e escopos
   - Módulos e Pacotes
@@ -68,6 +68,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **029** | [`Mundo-2-Python/Desafio-029.py`](./Mundo-2-Python/Desafio-029.py) | Tabuada v3.0 interativa que encerra automaticamente ao receber valor negativo. |
 | **030** | [`Mundo-2-Python/Desafio-030.py`](./Mundo-2-Python/Desafio-030.py) | Jogo de Par ou Ímpar contínuo interrompido via `break` ao perder. |
 | **031** | [`Mundo-2-Python/Desafio-031.py`](./Mundo-2-Python/Desafio-031.py) | Análise demográfica de grupo (maiores de 18, homens e mulheres jovens) em loop `while`. |
+| **032** | [`Mundo-2-Python/Desafio-032.py`](./Mundo-2-Python/Desafio-032.py) | Estatísticas em compras (total gasto, produtos acima de R$1000 e produto mais barato) com tuplas. |
+| **033** | [`Mundo-2-Python/Desafio-033.py`](./Mundo-2-Python/Desafio-033.py) | Simulador de Caixa Eletrônico com contagem automática de cédulas usando `while True` e `break`. |
 
 ---
 
