@@ -24,8 +24,9 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
   - Interrupção de fluxo com `break` e `continue`
 
 - **Mundo 3: Estruturas Compostas** 🚀 *(Em andamento)*
-  - Tuplas (variáveis compostas imutáveis)
-  - Listas, Dicionários, Funções, Módulos e Tratamento de Erros
+  - Tuplas (variáveis compostas imutáveis) ✅
+  - Listas simples e compostas (`[ ]`) 🚀
+  - Dicionários, Funções, Módulos e Tratamento de Erros
 
 ---
 
@@ -39,6 +40,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **002** | [`Mundo-3-Python/Desafio-002.py`](./Mundo-3-Python/Desafio-002.py) | Manipulação de tupla com times de futebol (fatiamento, ordenação com `sorted()` e posições). |
 | **003** | [`Mundo-3-Python/Desafio-003.py`](./Mundo-3-Python/Desafio-003.py) | Geração de cinco valores aleatórios em tupla com extração de maior e menor valor (`max`/`min`). |
 | **004** | [`Mundo-3-Python/Desafio-004.py`](./Mundo-3-Python/Desafio-004.py) | Análise estatística de dados em tupla usando `.count()`, `.index()` e filtragem de pares. |
+| **005** | [`Mundo-3-Python/Desafio-005.py`](./Mundo-3-Python/Desafio-005.py) | Listagem de preços tabular alinhada com preenchimento e dois ponteiros sobre tupla única. |
+| **006** | [`Mundo-3-Python/Desafio-006.py`](./Mundo-3-Python/Desafio-006.py) | Contagem e exibição de vogais de palavras em tupla utilizando laços `for` aninhados. |
 
 ---
 
