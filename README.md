@@ -23,15 +23,22 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
   - Estrutura de repetição `while` (laços indeterminados e validações)
   - Interrupção de fluxo com `break` e `continue`
 
-- **Mundo 3: Estruturas Compostas** 🚀 *(Próximo nível)*
-  - Tuplas, Listas e Dicionários
-  - Funções e escopos
-  - Módulos e Pacotes
-  - Tratamento de Erros e Exceções
+- **Mundo 3: Estruturas Compostas** 🚀 *(Em andamento)*
+  - Tuplas (variáveis compostas imutáveis)
+  - Listas, Dicionários, Funções, Módulos e Tratamento de Erros
 
 ---
 
 ## 🏆 Desafios Resolvidos
+
+### 🌍 Mundo 3: Estruturas Compostas
+
+| Desafio | Arquivo | Descrição |
+|:---:|:---:|:---|
+| **001** | [`Mundo-3-Python/Desafio-001.py`](./Mundo-3-Python/Desafio-001.py) | Leitura de número por extenso (0 a 20) com validação em loop e acesso por índice. |
+| **002** | [`Mundo-3-Python/Desafio-002.py`](./Mundo-3-Python/Desafio-002.py) | Manipulação de tupla com times de futebol (fatiamento, ordenação com `sorted()` e posições). |
+
+---
 
 ### 🌍 Mundo 2: Estruturas de Controle
 

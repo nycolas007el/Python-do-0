@@ -26,5 +26,4 @@ while True:
         totced = 0
         if total == 0:
             break
-print("Volte sempre ao Banco Curso em Vídeo! Tenha um bom dia!")
 
