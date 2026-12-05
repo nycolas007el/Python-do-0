@@ -1,6 +1,8 @@
-'027'
-'Escreva um programa que leia um número n inteiro qualquer e mostre na tela os n'
-'primeiros elementos de uma Sequência de Fibonacci.'
+"""
+027
+Escreva um programa que leia um número n inteiro qualquer e mostre na tela os n
+primeiros elementos de uma Sequência de Fibonacci.
+"""
 
 n = int(input("Digite um número : "))
 t1 = 0

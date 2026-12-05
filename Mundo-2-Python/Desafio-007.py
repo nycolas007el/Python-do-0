@@ -1,12 +1,14 @@
-'007'
-'Refaça o Desafio 035 dos Triângulos, acrescentando o recurso de mostrar que tipo de'
-'triângulo será formado:'
+"""
+007
+Refaça o Desafio 035 dos Triângulos, acrescentando o recurso de mostrar que tipo de
+triângulo será formado:
 
-'Primeiro verifique se as três retas PODEM formar um triângulo (com a regra do Mundo 1);'
-'Se puderem formar, use um if/elif/else aninhado para classificar:'
-'EQUILÁTERO: r1 == r2 == r3'
-'ESCALENO: r1 != r2 and r2 != r3 and r1 != r3'
-'ISÓSCELES: se não for nenhum dos dois acima, só pode ser isósceles!'
+Primeiro verifique se as três retas PODEM formar um triângulo (com a regra do Mundo 1);
+Se puderem formar, use um if/elif/else aninhado para classificar:
+EQUILÁTERO: r1 == r2 == r3
+ESCALENO: r1 != r2 and r2 != r3 and r1 != r3
+ISÓSCELES: se não for nenhum dos dois acima, só pode ser isósceles!
+"""
 
 n1 = float(input("Digite o valor de uma reta : ")) 
 n2 = float(input("Digite o valor de outra reta : "))

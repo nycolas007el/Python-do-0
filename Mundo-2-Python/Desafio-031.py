@@ -1,11 +1,13 @@
-'031'
-'Crie um programa que leia a idade e o sexo de várias pessoas.'
-'A cada pessoa cadastrada, o programa deverá perguntar se o usuário quer ou não continuar ([S/N]).'
-'No final, mostre:'
+"""
+031
+Crie um programa que leia a idade e o sexo de várias pessoas.
+A cada pessoa cadastrada, o programa deverá perguntar se o usuário quer ou não continuar ([S/N]).
+No final, mostre:
 
-'Quantas pessoas têm mais de 18 anos.'
-'Quantos homens foram cadastrados.'
-'Quantas mulheres têm menos de 20 anos.'
+Quantas pessoas têm mais de 18 anos.
+Quantos homens foram cadastrados.
+Quantas mulheres têm menos de 20 anos.
+"""
 
 q1 = 0
 q2 = 0

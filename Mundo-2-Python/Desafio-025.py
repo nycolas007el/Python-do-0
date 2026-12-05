@@ -1,5 +1,7 @@
-'025'
-'Faça um programa que leia um número qualquer e mostre o seu fatorial.'
+"""
+025
+Faça um programa que leia um número qualquer e mostre o seu fatorial.
+"""
 n = int(input("Digite um número : "))
 N = n -1
 while N!=0 :

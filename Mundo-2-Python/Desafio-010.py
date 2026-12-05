@@ -1,13 +1,15 @@
-'010'
-'Crie um programa que faça o computador jogar Jokenpô com você:'
+"""
+010
+Crie um programa que faça o computador jogar Jokenpô com você:
 
-'Mostre um menu:'
-'[ 0 ] PEDRA'
-'[ 1 ] PAPEL'
-'[ 2 ] TESOURA'
-'O computador sorteia uma jogada usando randint(0, 2);'
-'Crie uma lista com os nomes: itens = (Pedra, Papel, Tesoura);'
-'Faça uma contagem emocionante com time.sleep:'
+Mostre um menu:
+[ 0 ] PEDRA
+[ 1 ] PAPEL
+[ 2 ] TESOURA
+O computador sorteia uma jogada usando randint(0, 2);
+Crie uma lista com os nomes: itens = (Pedra, Papel, Tesoura);
+Faça uma contagem emocionante com time.sleep:
+"""
 from time import sleep
 import random
 print("\n'[ 0 ] PEDRA'\n'[ 1 ] PAPEL'\n'[ 2 ] TESOURA'\n")

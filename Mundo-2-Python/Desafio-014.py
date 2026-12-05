@@ -1,6 +1,8 @@
-'014'
-'Refaça o Desafio 009 da Tabuada, mostrando a tabuada de um número que o'
-'usuário escolher, só que agora utilizando um laço for!'
+"""
+014
+Refaça o Desafio 009 da Tabuada, mostrando a tabuada de um número que o
+usuário escolher, só que agora utilizando um laço for!
+"""
 
 n1 = int(input("Digite um número "))
 

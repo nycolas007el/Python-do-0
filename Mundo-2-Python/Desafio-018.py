@@ -1,20 +1,22 @@
-'018'
-'Crie um programa que leia uma frase qualquer e diga se ela é um palíndromo, desconsiderando os espaços.'
+"""
+018
+Crie um programa que leia uma frase qualquer e diga se ela é um palíndromo, desconsiderando os espaços.
 
-'💡 Dica de Manipulação de Texto do Mundo 1:'
+💡 Dica de Manipulação de Texto do Mundo 1:
 
-'Leia a frase, tire os espaços das pontas e jogue para maiúsculas:'
-'frase = str(input("...")).strip().upper()'
-'Divida as palavras em lista: palavras = frase.split()'
-'Junte tudo sem nenhum espaço no meio: junto = ''.join(palavras)'
-'Para inverter a palavra:'
-'Você pode usar o laço for:'
+Leia a frase, tire os espaços das pontas e jogue para maiúsculas:
+frase = str(input("...")).strip().upper()
+Divida as palavras em lista: palavras = frase.split()
+Junte tudo sem nenhum espaço no meio: junto = ''.join(palavras)
+Para inverter a palavra:
+Você pode usar o laço for:
 
-'inverso = '' '
-'for letra in range(len(junto) - 1, -1, -1):'
-'    inverso += junto[letra]'
-'Ou o fatiamento ninja do Python: inverso = junto[::-1]!'
-'Se inverso == junto: Temos um palíndromo!'
+inverso = ''
+for letra in range(len(junto) - 1, -1, -1):
+    inverso += junto[letra]
+Ou o fatiamento ninja do Python: inverso = junto[::-1]!
+Se inverso == junto: Temos um palíndromo!
+"""
 
 frase = str(input("Digite uma frase/palavra : ")).strip().upper()
 palavras = frase.split()

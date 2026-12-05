@@ -1,10 +1,12 @@
-'032'
-'Crie um programa que leia o nome e o preço de vários produtos.'
-'O programa deverá perguntar se o usuário vai continuar ([S/N]). No final, mostre:'
+"""
+032
+Crie um programa que leia o nome e o preço de vários produtos.
+O programa deverá perguntar se o usuário vai continuar ([S/N]). No final, mostre:
 
-'Qual é o total gasto na compra.'
-'Quantos produtos custam mais de R$ 1.000,00.'
-'Qual é o nome do produto mais barato.'
+Qual é o total gasto na compra.
+Quantos produtos custam mais de R$ 1.000,00.
+Qual é o nome do produto mais barato.
+"""
 n = ''
 
 v = 1

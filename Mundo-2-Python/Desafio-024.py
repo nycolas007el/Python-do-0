@@ -1,14 +1,16 @@
-'024'
-'Crie um programa que leia dois valores e mostre um menu na tela:'
+"""
+024
+Crie um programa que leia dois valores e mostre um menu na tela:
 
-'[ 1 ] somar'
-'[ 2 ] multiplicar'
-'[ 3 ] maior'
-'[ 4 ] novos números (permite digitar dois novos números!)'
-'[ 5 ] sair do programa'
+[ 1 ] somar
+[ 2 ] multiplicar
+[ 3 ] maior
+[ 4 ] novos números (permite digitar dois novos números!)
+[ 5 ] sair do programa
 
-'Seu programa deverá realizar a operação solicitada em cada caso e continuar mostrando o menu até '
-'o usuário escolher a opção 5 (sair).'
+Seu programa deverá realizar a operação solicitada em cada caso e continuar mostrando o menu até
+o usuário escolher a opção 5 (sair).
+"""
 from time import sleep
 n = True
 n1 = 0

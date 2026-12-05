@@ -1,12 +1,14 @@
-'002'
-'Escreva um programa que leia um número inteiro qualquer e peça para o usuário escolher qual será a'
-'base de conversão:'
+"""
+002
+Escreva um programa que leia um número inteiro qualquer e peça para o usuário escolher qual será a
+base de conversão:
 
-'Digite 1 para BINÁRIO'
-'Digite 2 para OCTAL'
-'Digite 3 para HEXADECIMAL'
+Digite 1 para BINÁRIO
+Digite 2 para OCTAL
+Digite 3 para HEXADECIMAL
 
-'Use if, elif e else para tratar a escolha do usuário (e avise se ele digitar uma opção inválida!).'
+Use if, elif e else para tratar a escolha do usuário (e avise se ele digitar uma opção inválida!).
+"""
 
 n1 = int(input("Digite um número : "))
 print("Digite [1] para BINÁRIO\nDigite [2] para OCTAL\nDigite [3] para HEXADECIMAL")

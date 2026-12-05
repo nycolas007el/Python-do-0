@@ -1,10 +1,12 @@
-'003'
-'Crie um programa que vai gerar cinco números aleatórios e colocar em uma tupla.'
-'Depois disso, mostre:'
+"""
+003
+Crie um programa que vai gerar cinco números aleatórios e colocar em uma tupla.
+Depois disso, mostre:
 
-'A listagem de números gerados.'
-'Qual é o menor valor que está na tupla.'
-'Qual é o maior valor que está na tupla.'
+A listagem de números gerados.
+Qual é o menor valor que está na tupla.
+Qual é o maior valor que está na tupla.
+"""
 
 import random
 

@@ -1,7 +1,9 @@
-'029'
-'Faça um programa que mostre a tabuada de vários números, um de cada vez, para cada valor'
-'digitado pelo usuário.'
-'O programa será interrompido quando o número solicitado for negativo (ex: -1).'
+"""
+029
+Faça um programa que mostre a tabuada de vários números, um de cada vez, para cada valor
+digitado pelo usuário.
+O programa será interrompido quando o número solicitado for negativo (ex: -1).
+"""
 n = 1
 while n >= 0 :
     n = int(input("Digite um número : "))
