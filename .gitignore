@@ -5,3 +5,7 @@
 # Pastas e arquivos privados que não devem ir para o GitHub
 Projeto-000.py/
 [Pp]rojeto-000*
+
+# Arquivos temporários compilados pelo Python
+__pycache__/
+*.py[cod]
