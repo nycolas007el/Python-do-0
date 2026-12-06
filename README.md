@@ -44,6 +44,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **006** | [`Mundo-3-Python/Desafio-006.py`](./Mundo-3-Python/Desafio-006.py) | Contagem e exibição de vogais de palavras em tupla utilizando laços `for` aninhados. |
 | **007** | [`Mundo-3-Python/Desafio-007.py`](./Mundo-3-Python/Desafio-007.py) | Leitura de 5 valores em lista com detecção de todas as posições de maior e menor valor. |
 | **008** | [`Mundo-3-Python/Desafio-008.py`](./Mundo-3-Python/Desafio-008.py) | Cadastro dinâmico de valores únicos em lista usando `not in`, `.append()` e ordenação `.sort()`. |
+| **009** | [`Mundo-3-Python/Desafio-009.py`](./Mundo-3-Python/Desafio-009.py) | Inserção ordenada manual em lista sem `.sort()` utilizando `.insert()`. |
+| **010** | [`Mundo-3-Python/Desafio-010.py`](./Mundo-3-Python/Desafio-010.py) | Extração de dados de lista (contagem com `len()`, ordem decrescente e busca por valor). |
 
 ---
 
