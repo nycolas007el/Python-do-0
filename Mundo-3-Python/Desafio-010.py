@@ -15,7 +15,7 @@ while True :
     if m.upper() == 'N' :
         break
 q1 = len(a)
-a.sort(reverse=True)
+q2 = a.sort(reverse=True)
 q3 = 'O número 5 não está na lista'
 if 5 in a :
     q3 = 'O número 5 está na lista'
