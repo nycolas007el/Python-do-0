@@ -48,6 +48,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **010** | [`Mundo-3-Python/Desafio-010.py`](./Mundo-3-Python/Desafio-010.py) | Extração de dados de lista (contagem com `len()`, ordem decrescente e busca por valor). |
 | **011** | [`Mundo-3-Python/Desafio-011.py`](./Mundo-3-Python/Desafio-011.py) | Separação dinâmica de valores lidos em três listas (completa, pares e ímpares). |
 | **012** | [`Mundo-3-Python/Desafio-012.py`](./Mundo-3-Python/Desafio-012.py) | Validação sintática de parênteses em expressões usando estrutura de pilha (`.append()`/`.pop()`). |
+| **013** | [`Mundo-3-Python/Desafio-013.py`](./Mundo-3-Python/Desafio-013.py) | Cadastro em lista composta com análise de maior/menor peso e listagem nominal. |
+| **014** | [`Mundo-3-Python/Desafio-014.py`](./Mundo-3-Python/Desafio-014.py) | Lista composta única segregando pares e ímpares ordenados internamente com `.sort()`. |
 
 ---
 
