@@ -50,6 +50,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **012** | [`Mundo-3-Python/Desafio-012.py`](./Mundo-3-Python/Desafio-012.py) | Validação sintática de parênteses em expressões usando estrutura de pilha (`.append()`/`.pop()`). |
 | **013** | [`Mundo-3-Python/Desafio-013.py`](./Mundo-3-Python/Desafio-013.py) | Cadastro em lista composta com análise de maior/menor peso e listagem nominal. |
 | **014** | [`Mundo-3-Python/Desafio-014.py`](./Mundo-3-Python/Desafio-014.py) | Lista composta única segregando pares e ímpares ordenados internamente com `.sort()`. |
+| **015** | [`Mundo-3-Python/Desafio-015.py`](./Mundo-3-Python/Desafio-015.py) | Preenchimento e exibição formatada de uma matriz 3x3 utilizando listas compostas. |
+| **016** | [`Mundo-3-Python/Desafio-016.py`](./Mundo-3-Python/Desafio-016.py) | Análise de matriz 3x3 (soma de pares, soma da terceira coluna e maior valor da segunda linha). |
 
 ---
 
