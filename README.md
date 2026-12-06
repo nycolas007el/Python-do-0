@@ -55,6 +55,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **016** | [`Mundo-3-Python/Desafio-016.py`](./Mundo-3-Python/Desafio-016.py) | Análise de matriz 3x3 (soma de pares, soma da terceira coluna e maior valor da segunda linha). |
 | **017** | [`Mundo-3-Python/Desafio-017.py`](./Mundo-3-Python/Desafio-017.py) | Gerador de palpites para a Mega Sena sem números repetidos usando lista composta. |
 | **018** | [`Mundo-3-Python/Desafio-018.py`](./Mundo-3-Python/Desafio-018.py) | Sistema de boletim escolar com média e consulta de notas individuais usando listas compostas. |
+| **019** | [`Mundo-3-Python/Desafio-019.py`](./Mundo-3-Python/Desafio-019.py) | Cadastro de aluno e situação escolar em dicionário exibido via `.items()`. |
+| **020** | [`Mundo-3-Python/Desafio-020.py`](./Mundo-3-Python/Desafio-020.py) | Ranking ordenado de jogo de dados com dicionário, `randint()` e `itemgetter()`. |
 
 ---
 
