@@ -25,8 +25,9 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 
 - **Mundo 3: Estruturas Compostas** 🚀 *(Em andamento)*
   - Tuplas (variáveis compostas imutáveis) ✅
-  - Listas simples e compostas (`[ ]`) 🚀
-  - Dicionários, Funções, Módulos e Tratamento de Erros
+  - Listas simples e compostas (`[ ]`) ✅
+  - Dicionários (`{ }`) 🚀
+  - Funções, Módulos e Tratamento de Erros
 
 ---
 
@@ -52,6 +53,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **014** | [`Mundo-3-Python/Desafio-014.py`](./Mundo-3-Python/Desafio-014.py) | Lista composta única segregando pares e ímpares ordenados internamente com `.sort()`. |
 | **015** | [`Mundo-3-Python/Desafio-015.py`](./Mundo-3-Python/Desafio-015.py) | Preenchimento e exibição formatada de uma matriz 3x3 utilizando listas compostas. |
 | **016** | [`Mundo-3-Python/Desafio-016.py`](./Mundo-3-Python/Desafio-016.py) | Análise de matriz 3x3 (soma de pares, soma da terceira coluna e maior valor da segunda linha). |
+| **017** | [`Mundo-3-Python/Desafio-017.py`](./Mundo-3-Python/Desafio-017.py) | Gerador de palpites para a Mega Sena sem números repetidos usando lista composta. |
+| **018** | [`Mundo-3-Python/Desafio-018.py`](./Mundo-3-Python/Desafio-018.py) | Sistema de boletim escolar com média e consulta de notas individuais usando listas compostas. |
 
 ---
 
