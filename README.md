@@ -57,6 +57,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **018** | [`Mundo-3-Python/Desafio-018.py`](./Mundo-3-Python/Desafio-018.py) | Sistema de boletim escolar com média e consulta de notas individuais usando listas compostas. |
 | **019** | [`Mundo-3-Python/Desafio-019.py`](./Mundo-3-Python/Desafio-019.py) | Cadastro de aluno e situação escolar em dicionário exibido via `.items()`. |
 | **020** | [`Mundo-3-Python/Desafio-020.py`](./Mundo-3-Python/Desafio-020.py) | Ranking ordenado de jogo de dados com dicionário, `randint()` e `itemgetter()`. |
+| **021** | [`Mundo-3-Python/Desafio-021.py`](./Mundo-3-Python/Desafio-021.py) | Cadastro de trabalhador com cálculo de idade atual e previsão de aposentadoria via `datetime`. |
+| **022** | [`Mundo-3-Python/Desafio-022.py`](./Mundo-3-Python/Desafio-022.py) | Gerenciamento de jogador de futebol combinando lista de gols e soma total em dicionário. |
 
 ---
 
