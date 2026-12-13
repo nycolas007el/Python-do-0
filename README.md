@@ -64,6 +64,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **024** | [`Mundo-3-Python/Desafio-024.py`](./Mundo-3-Python/Desafio-024.py) | Sistema completo de gerenciamento de vários jogadores com tabela alinhada e consulta individual. |
 | **025** | [`Mundo-3-Python/Desafio-025.py`](./Mundo-3-Python/Desafio-025.py) | Criação da função `area()` recebendo largura e comprimento para cálculo de terrenos. |
 | **026** | [`Mundo-3-Python/Desafio-026.py`](./Mundo-3-Python/Desafio-026.py) | Função `escreva()` com bordas dinâmicas adaptáveis ao tamanho da string. |
+| **027** | [`Mundo-3-Python/Desafio-027.py`](./Mundo-3-Python/Desafio-027.py) | Função `contador()` para contagens crescentes, regressivas e personalizadas. |
+| **028** | [`Mundo-3-Python/Desafio-028.py`](./Mundo-3-Python/Desafio-028.py) | Função `maior()` com empacotamento de parâmetros (`*num`) e proteção para chamada vazia. |
 
 ---
 
