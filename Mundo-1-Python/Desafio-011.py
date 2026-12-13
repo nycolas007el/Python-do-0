@@ -1,12 +1,11 @@
 """
 011
-Faça um programa que leia a largura e a altura de uma parede em metros. O programa deve:
-Calcular a área da parede (Lembrando: área = largura * altura).
-Calcular a quantidade de tinta necessária para pintá-la, sabendo que cada litro de
-tinta pinta uma área de 2 metros quadrados (2m²).
+Faça um programa que leia a largura e a altura de uma parede em metros, calcule a sua área
+e a quantidade de tinta necessária para pintá-la (sabendo que cada litro pinta 2m²).
 """
-
-n1 = float(input("Digite a largura (em metros) : "))
-n2 = float(input("Digite a altura (em metros : )"))
-print(f"A parede é de {n1:.2f}x{n2:.2f} sua área é de {n1*n2:.2f}")
-print(f"A tinta necessaria é de {(n1*n2)/2:.2f}") 
+largura = float(input("Largura da parede (em metros): "))
+altura = float(input("Altura da parede (em metros): "))
+area = largura * altura
+tinta = area / 2
+print(f"Sua parede tem a dimensão de {largura:.2f}x{altura:.2f} e sua área é de {area:.2f}m².")
+print(f"Para pintar essa parede, você precisará de {tinta:.2f}L de tinta.")

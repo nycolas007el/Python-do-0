@@ -1,17 +1,19 @@
 """
 006
-Crie um programa que tenha uma tupla com várias palavras (não usar acentos).
-Depois disso, você deve mostrar, para cada palavra, quais são as suas vogais.
+Crie um programa que tenha uma tupla com várias palavras (sem acentos).
+Depois disso, mostre, para cada palavra, quais são as suas vogais.
 """
+palavras = (
+    "Sol", "lua", "estrela", "vento",
+    "chuva", "mar", "rio", "montanha", "arvore",
+    "flor", "caminho", "casa", "amigo", "tempo",
+    "musica", "sonho", "coragem", "calma", "viagem",
+    "liberdade",
+)
 
-pasta = ('Sol', 'lua', 'estrela', 'vento', 
-'chuva', 'mar', 'rio', 'montanha', 'arvore', 
-'flor', 'caminho', 'casa', 'amigo', 'tempo', 
-'musica', 'sonho', 'coragem', 'calma', 'viagem', 
-'liberdade')
-
-for p in pasta:
-    print(f"\nNa palavra {p.upper()} temos: ", end="")
-    for letra in p:
-        if letra.lower() in 'aeiou':
-            print(letra, end=" ")
+for palavra in palavras:
+    print(f"\nNa palavra {palavra.upper()} temos: ", end="")
+    for letra in palavra:
+        if letra.lower() in "aeiou":
+            print(letra.lower(), end=" ")
+print()

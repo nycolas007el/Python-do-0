@@ -1,9 +1,8 @@
 """
 007
-Desenvolva um programa que leia as duas notas de um aluno
-(atenção: notas podem ter ponto/vírgula, tipo 7.5, então use float em vez de int!),
-calcule e mostre a média dele.
+Desenvolva um programa que leia as duas notas de um aluno, calcule e mostre a sua média.
 """
-n1 = float(input("Digite uma nota "))
-n2 = float(input("Digite outra nota "))
-print(f"Sua média é : {(n1+n2)/2}")
+nota1 = float(input("Primeira nota do aluno: "))
+nota2 = float(input("Segunda nota do aluno: "))
+media = (nota1 + nota2) / 2
+print(f"A média entre {nota1:.1f} e {nota2:.1f} é igual a {media:.2f}.")

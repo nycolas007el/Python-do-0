@@ -1,21 +1,16 @@
 """
-17
+017
 Faça um programa que leia um número inteiro e diga se ele é ou não um NÚMERO PRIMO.
-
-💡 Como resolver com o laço for:
-
-Crie uma variável para contar quantas vezes ele foi dividido: tot = 0
-Faça um laço de 1 até o próprio número: for c in range(1, num + 1):
-Se o número for divisível por c (if num % c == 0:), adicione 1 ao contador: tot += 1
-Fora do laço, se tot == 2: É PRIMO! Senão: NÃO É PRIMO!
 """
+numero = int(input("Digite um número: "))
+total_divisores = 0
 
-n1 = int(input("Digite um número : "))
-tot = 0
-for c in range(1, n1 + 1):
-    if n1 % c == 0:
-        tot += 1
-if tot == 2:
-    print("Seu número É PRIMO!")
+for cont in range(1, numero + 1):
+    if numero % cont == 0:
+        total_divisores += 1
+
+print(f"O número {numero} foi divisível {total_divisores} vezes.")
+if total_divisores == 2:
+    print("E por isso ele É PRIMO!")
 else:
-    print("Seu número NÃO É PRIMO!")
+    print("E por isso ele NÃO É PRIMO!")

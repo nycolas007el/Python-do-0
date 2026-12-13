@@ -1,16 +1,15 @@
 """
 004
 Faça um programa que leia algo pelo teclado e mostre na tela o seu tipo primitivo e todas as
-informações possíveis sobre ele (se é numérico, se é texto, se só tem espaços, se está em
-maiúsculas, etc.), usando os métodos de teste que acabamos de ver e a sua linda f-string!
+informações possíveis sobre ele.
 """
-algo = input("Digite qualquer coisa ")
+algo = input("Digite qualquer coisa: ")
 
-print("O tipo primitivo desse valor é : ", type(algo))
-print("Só tem espaços?", algo.isspace())
-print("É número?",algo.isnumeric())
-print("É alfabetico (Só letras)?", algo.isalpha())
-print("É alfanumerico (Números e letras)?", algo.isalnum())
-print("Está maiúsculas?",algo.isupper())
-print("Está minúsculas?",algo.islower())
-print("Está capitalizada (com a primeira maiuscula)?",algo.istitle())
+print(f"O tipo primitivo desse valor é: {type(algo)}")
+print(f"Só tem espaços? {algo.isspace()}")
+print(f"É um número? {algo.isnumeric()}")
+print(f"É alfabético? {algo.isalpha()}")
+print(f"É alfanumérico? {algo.isalnum()}")
+print(f"Está em maiúsculas? {algo.isupper()}")
+print(f"Está em minúsculas? {algo.islower()}")
+print(f"Está capitalizada? {algo.istitle()}")

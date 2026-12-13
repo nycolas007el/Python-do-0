@@ -1,13 +1,11 @@
 """
 015
-Desenvolva um programa que leia seis números inteiros digitados pelo
-usuário (usando um input() dentro do for).
+Desenvolva um programa que leia seis números inteiros digitados pelo usuário.
 Calcule e mostre a soma apenas daqueles que forem PARES.
-Se o valor digitado for ímpar, desconsidere-o (não some!).
 """
-m = 0
-for c in range(0, 6, 1) :
-   n =  int(input("Digite um número : "))
-   if n%2 == 0 :
-    m += n
-print(m)
+soma = 0
+for cont in range(1, 7):
+    numero = int(input(f"Digite o {cont}º valor: "))
+    if numero % 2 == 0:
+        soma += numero
+print(f"A soma dos números pares digitados foi {soma}.")

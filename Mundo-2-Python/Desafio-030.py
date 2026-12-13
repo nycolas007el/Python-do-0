@@ -1,23 +1,28 @@
 """
 030
 Faça um programa que jogue par ou ímpar com o computador!
-
-O jogo só será interrompido quando o jogador PERDER (usando break!), mostrando o total de vitórias
-consecutivas que ele conquistou no final do jogo.
+O jogo só será interrompido quando o jogador PERDER (usando break), mostrando o total de vitórias
+consecutivas conquistadas no final.
 """
+from random import randint
 
-import random
+vitorias = 0
+while True:
+    jogador = int(input("Diga um valor: "))
+    computador = randint(0, 10)
+    total = jogador + computador
+    tipo = " "
+    while tipo not in ("P", "I"):
+        tipo = input("Par ou Ímpar? [P/I] ").strip().upper()[0]
 
-n = True
-v = 0
-while n == True :
-    n1 = int(input("Digite um número : "))
-    n2 = random.randint(0,10)
-    n3 = n1+n2
-    if n3 %2 == 0 : 
-        print("Você ganhou ")
-        v += 1
-    else : 
-        print("Você perdeu")
+    print(f"Você jogou {jogador} e o computador {computador}. Total de {total} -> ", end="")
+    print("DEU PAR!" if total % 2 == 0 else "DEU ÍMPAR!")
+
+    if (tipo == "P" and total % 2 == 0) or (tipo == "I" and total % 2 == 1):
+        print("Você VENCEU! Vamos jogar novamente...")
+        vitorias += 1
+    else:
+        print("Você PERDEU!")
         break
-print(f"Você ganhou : {v} vezes")
+
+print(f"GAME OVER! Você venceu {vitorias} vezes.")

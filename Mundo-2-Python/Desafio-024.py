@@ -1,46 +1,40 @@
 """
 024
 Crie um programa que leia dois valores e mostre um menu na tela:
-
-[ 1 ] somar
-[ 2 ] multiplicar
-[ 3 ] maior
-[ 4 ] novos números (permite digitar dois novos números!)
-[ 5 ] sair do programa
-
-Seu programa deverá realizar a operação solicitada em cada caso e continuar mostrando o menu até
-o usuário escolher a opção 5 (sair).
+[ 1 ] somar | [ 2 ] multiplicar | [ 3 ] maior | [ 4 ] novos números | [ 5 ] sair
+Seu programa deverá realizar a operação solicitada em cada caso até o usuário escolher sair.
 """
-from time import sleep
-n = True
-n1 = 0
-n2 = 0
-while n == True :
-    o = int(input("Escolha uma das opções\n'[ 1 ] somar'\n'[ 2 ] multiplicar'\n'[ 3 ] maior'\n'[ 4 ] novos números (permite digitar dois novos números!)'\n'[ 5 ] sair do programa'\n"))
-    
-    if o == 1 :
-        n1 = float(input("Digite um número : "))
-        n2 = float(input("Digite outro número : "))
-        print(f"Sua soma é igual : {n1+n2}")
-    elif o == 2 :
-        n1 = float(input("Digite um número : "))
-        n2 = float(input("Digite outro número : "))
-        print(f"Sua multiplicação é igual : {n1*n2}")
-    elif o == 3 :
-        n1 = float(input("Digite um número : "))
-        n2 = float(input("Digite outro número : "))
-        if n1 > n2 :
-            print(f"O número : {n1} é maior ")
-        elif n2 > n1: 
-            print(f"O número : {n2} é maior")
-        else :
-            print("Os números são iguais")
-    elif o == 4 :
-        print("")
-    elif o== 5 :
-        print("Fim")
-        n = False
-    else : 
-        print("Ocorreu algum erro")
-    sleep(2)
-    
+num1 = float(input("Primeiro valor: "))
+num2 = float(input("Segundo valor: "))
+opcao = 0
+
+while opcao != 5:
+    print(
+        "\n[ 1 ] somar\n"
+        "[ 2 ] multiplicar\n"
+        "[ 3 ] maior\n"
+        "[ 4 ] novos números\n"
+        "[ 5 ] sair do programa"
+    )
+    opcao = int(input(">>>>> Qual é a sua opção? "))
+
+    if opcao == 1:
+        print(f"A soma entre {num1} + {num2} é {num1 + num2}.")
+    elif opcao == 2:
+        print(f"O resultado de {num1} x {num2} é {num1 * num2}.")
+    elif opcao == 3:
+        if num1 > num2:
+            print(f"Entre {num1} e {num2}, o maior valor é {num1}.")
+        elif num2 > num1:
+            print(f"Entre {num1} e {num2}, o maior valor é {num2}.")
+        else:
+            print("Os dois valores são iguais!")
+    elif opcao == 4:
+        print("Informe os números novamente:")
+        num1 = float(input("Primeiro valor: "))
+        num2 = float(input("Segundo valor: "))
+    elif opcao == 5:
+        print("Finalizando...")
+    else:
+        print("Opção inválida. Tente novamente!")
+print("Fim do programa! Volte sempre!")

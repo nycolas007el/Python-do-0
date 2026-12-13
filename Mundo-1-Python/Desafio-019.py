@@ -5,9 +5,10 @@ Faça um programa que ajude ele, lendo o nome dos quatro alunos e escrevendo na 
 nome do escolhido.
 """
 import random
-n1 = str(input("Digite nome do aluno 1 : "))
-n2 = str(input("Digite nome do aluno 2 : "))
-n3 = str(input("Digite nome do aluno 3 : "))
-n4 = str(input("Digite nome do aluno 4 : "))
-alunos = [n1,n2,n3,n4]
-print(f"Aluno escolhido foi {random.choice(alunos)}")
+
+aluno1 = input("Primeiro aluno: ").strip()
+aluno2 = input("Segundo aluno: ").strip()
+aluno3 = input("Terceiro aluno: ").strip()
+aluno4 = input("Quarto aluno: ").strip()
+alunos = [aluno1, aluno2, aluno3, aluno4]
+print(f"O aluno escolhido foi {random.choice(alunos)}!")

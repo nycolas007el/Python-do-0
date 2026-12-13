@@ -1,16 +1,18 @@
 """
 009
 Faça um programa que leia um número inteiro qualquer pelo teclado e mostre na tela
-a sua tabuada completa (do 1 ao 10), bem formatada e alinhada!
+a sua tabuada completa (do 1 ao 10).
 """
-n1 = int(input("Digite um número "))
-print(f"{n1} x 1 = {n1*1}")
-print(f"{n1} x 2 = {n1*2}")
-print(f"{n1} x 3 = {n1*3}")
-print(f"{n1} x 4 = {n1*4}")
-print(f"{n1} x 5 = {n1*5}")
-print(f"{n1} x 6 = {n1*6}")
-print(f"{n1} x 7 = {n1*7}")
-print(f"{n1} x 8 = {n1*8}")
-print(f"{n1} x 9 = {n1*9}")
-print(f"{n1} x 10 = {n1*10}")
+numero = int(input("Digite um número para ver sua tabuada: "))
+print("-" * 14)
+print(f"{numero} x  1 = {numero * 1}")
+print(f"{numero} x  2 = {numero * 2}")
+print(f"{numero} x  3 = {numero * 3}")
+print(f"{numero} x  4 = {numero * 4}")
+print(f"{numero} x  5 = {numero * 5}")
+print(f"{numero} x  6 = {numero * 6}")
+print(f"{numero} x  7 = {numero * 7}")
+print(f"{numero} x  8 = {numero * 8}")
+print(f"{numero} x  9 = {numero * 9}")
+print(f"{numero} x 10 = {numero * 10}")
+print("-" * 14)

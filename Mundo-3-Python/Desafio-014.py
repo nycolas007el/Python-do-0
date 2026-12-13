@@ -1,22 +1,19 @@
 """
 014
-Crie um programa onde o usuário possa digitar sete valores numéricos e cadastre-os em uma única lista
-que mantenha separados os valores pares e ímpares (ou seja: num = [[], []], onde num[0] são os pares e
-num[1] são os ímpares!).
-No final, mostre os valores pares e ímpares em ordem crescente!
+Crie um programa onde o usuário possa digitar sete valores numéricos e cadastre-os em uma única
+lista que mantenha separados os valores pares e ímpares, exibidos em ordem crescente.
 """
-a = [[],[]]
-for c in range(0, 7, 1) :
-    n = int(input("Digite um número : "))
-    if n % 2 == 0 :
-        a[0].append(n)
-    else : 
-        a[1].append(n)
-a[0].sort()
-a[1].sort()
-print("Lista 1")
-for t in a[0] :
-    print(t)
-print("Lista 2")
-for t in a[1] :
-    print(t)
+numeros = [[], []]
+
+for cont in range(1, 8):
+    valor = int(input(f"Digite o {cont}º valor: "))
+    if valor % 2 == 0:
+        numeros[0].append(valor)
+    else:
+        numeros[1].append(valor)
+
+numeros[0].sort()
+numeros[1].sort()
+
+print(f"\nOs valores pares digitados foram: {numeros[0]}")
+print(f"Os valores ímpares digitados foram: {numeros[1]}")

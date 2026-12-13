@@ -1,29 +1,26 @@
 """
 022
-Crie um programa que gerencie o aproveitamento de um jogador de futebol:
-
-Leia o nome do jogador e quantas partidas ele jogou.
-Depois, leia a quantidade de gols feitos em cada partida (guardando numa lista partidas = []).
-No final, guarde tudo em um dicionário, incluindo o total de gols feitos durante o campeonato
-(sum(partidas)!).
-Mostre os dados com .items() e depois detalhe partida por partida (Na partida 1, fez X gols...).
+Crie um programa que gerencie o aproveitamento de um jogador de futebol.
+Leia o nome, quantas partidas jogou e os gols em cada partida, guardando tudo em um dicionário.
 """
+jogador = {}
+partidas = []
 
-m = str(input("Digite o nome do jogador : ")), int(input("Digite a quantidade de partidas jogadas : "))
-n = 1
-p = []
-while m[1] >= n:
-    p.append(int(input(f"Digite a quantidade de gols na partida {n} : ")))
-    n += 1
-d = {}
-d['nome'] = m[0]
-d['gols'] = p[:]
-d['total'] = sum(p)
+jogador["nome"] = input("Nome do jogador: ").strip()
+total_partidas = int(input(f"Quantas partidas {jogador['nome']} jogou? "))
+
+for cont in range(1, total_partidas + 1):
+    partidas.append(int(input(f"  Quantos gols na partida {cont}? ")))
+
+jogador["gols"] = partidas[:]
+jogador["total"] = sum(partidas)
+
 print("-=" * 20)
-for k, v in d.items():
-    print(f"{k} : {v}")
+for chave, valor in jogador.items():
+    print(f"{chave}: {valor}")
+
 print("-=" * 20)
-print(f"O jogador {d['nome']} jogou {len(d['gols'])} partidas.")
-for i, g in enumerate(d['gols']):
-    print(f"   => Na partida {i + 1}, fez {g} gols.")
-print(f"Foi um total de {d['total']} gols.")
+print(f"O jogador {jogador['nome']} jogou {len(jogador['gols'])} partidas.")
+for i, gols in enumerate(jogador["gols"], start=1):
+    print(f"   => Na partida {i}, fez {gols} gols.")
+print(f"Foi um total de {jogador['total']} gols.")

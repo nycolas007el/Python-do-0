@@ -3,10 +3,10 @@
 Desenvolva um programa que leia o comprimento de três retas e diga ao
 usuário se elas podem ou não formar um triângulo.
 """
-n1 = float(input("Digite o valor de uma reta : ")) 
-n2 = float(input("Digite o valor de outra reta : "))
-n3 = float(input("Digite o valor de mais uma reta : "))
-if n1 + n2 > n3 and n3 + n1 > n2 and n3 + n2 > n1:
-    print("As retas podem formar um triangulo")
-else :
-    print("As retas não formam um triangulo")
+reta1 = float(input("Primeiro segmento: "))
+reta2 = float(input("Segundo segmento: "))
+reta3 = float(input("Terceiro segmento: "))
+if reta1 + reta2 > reta3 and reta1 + reta3 > reta2 and reta2 + reta3 > reta1:
+    print("Os segmentos acima PODEM FORMAR um triângulo!")
+else:
+    print("Os segmentos acima NÃO PODEM FORMAR um triângulo!")

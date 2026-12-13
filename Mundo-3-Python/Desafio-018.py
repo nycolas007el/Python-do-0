@@ -1,21 +1,17 @@
 """
 018
-Crie um programa que leia nome e duas notas de vários alunos e guarde tudo em uma lista composta
-(ex: ficha.append([nome, [nota1, nota2], media])).No final:
-
-Mostre um boletim contendo a média de cada aluno (com o número do aluno, nome e média).
-Permita que o usuário possa mostrar as notas individuais de cada aluno digitando o número dele
-(999 para interromper!).
+Crie um programa que leia nome e duas notas de vários alunos e guarde tudo em uma lista composta.
+Mostre um boletim com a média de cada aluno e permita consultar as notas individuais (999 interrompe).
 """
-
 ficha = []
+
 while True:
-    nome = str(input("Nome: "))
+    nome = input("Nome: ").strip()
     nota1 = float(input("Nota 1: "))
     nota2 = float(input("Nota 2: "))
     media = (nota1 + nota2) / 2
     ficha.append([nome, [nota1, nota2], media])
-    resp = str(input("Quer continuar? [S/N] ")).strip().upper()
+    resp = input("Quer continuar? [S/N] ").strip().upper()
     if resp == "N":
         break
 

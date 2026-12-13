@@ -1,31 +1,39 @@
 """
 027
-Faça um programa que tenha uma função chamada contador(), que receba três parâmetros: inicio, fim e
-passo, e realize a contagem!
-Seu programa tem que realizar três contagens através da função criada:
-
-De 1 até 10, de 1 em 1.
-De 10 até 0, de 2 em 2 (regressiva!).
-Uma contagem personalizada (o usuário digita inicio, fim e passo!).
+Faça um programa que tenha uma função chamada contador(), que receba três parâmetros:
+inicio, fim e passo, realizando contagens crescentes, regressivas e personalizadas.
 """
+from time import sleep
 
 
-def contador(num1, num2, num3):
-    if num3 < 0:
-        print(num2)
-        while num1 < num2:
-            num2 += num3
-            print(num2)
-    elif num3 > 0:
-        print(num1)
-        while num1 < num2:
-            num1 += num3
-            print(num1)
+def contador(inicio, fim, passo):
+    if passo < 0:
+        passo *= -1
+    if passo == 0:
+        passo = 1
+
+    print("-=" * 20)
+    print(f"Contagem de {inicio} até {fim} de {passo} em {passo}:")
+    cont = inicio
+    if inicio < fim:
+        while cont <= fim:
+            print(f"{cont} ", end="", flush=True)
+            sleep(0.2)
+            cont += passo
     else:
-        print("Erro seu número 'passo' é 0")
+        while cont >= fim:
+            print(f"{cont} ", end="", flush=True)
+            sleep(0.2)
+            cont -= passo
+    print("FIM!")
 
 
-i = int(input("Digite seu número de inicio : "))
-f = int(input("Digite seu número de fim : "))
-p = int(input("Digite o número passo : "))
-contador(i, f, p)
+contador(1, 10, 1)
+contador(10, 0, 2)
+
+print("-=" * 20)
+print("Agora é sua vez de personalizar a contagem!")
+ini = int(input("Início: "))
+fim = int(input("Fim:    "))
+pas = int(input("Passo:  "))
+contador(ini, fim, pas)

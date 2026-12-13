@@ -2,7 +2,7 @@
 006
 Crie um algoritmo que leia um número e mostre o seu dobro, o seu triplo e a sua raiz quadrada.
 """
-n1 = int(input("Digite um número "))
-print(f"Esse é o dobro do número : {n1*2}")
-print(f"Esse é o triplo do número : {n1*3}")
-print(f"Essa é a raiz quadrada : {n1**0.5}")
+numero = int(input("Digite um número: "))
+print(f"O dobro de {numero} vale {numero * 2}.")
+print(f"O triplo de {numero} vale {numero * 3}.")
+print(f"A raiz quadrada de {numero} vale {numero ** 0.5:.2f}.")

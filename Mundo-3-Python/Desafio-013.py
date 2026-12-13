@@ -1,43 +1,40 @@
 """
 013
-Faça um programa que leia nome e peso de várias pessoas, guardando tudo em uma lista composta 
-(ex: [['Ana', 65], ['Pedro', 95], ...]).
-No final, mostre:
-
-Quantas pessoas foram cadastradas (len(princ)).
-Uma listagem com as pessoas mais pesadas (quem atingiu o maior peso).
-Uma listagem com as pessoas mais leves (quem atingiu o menor peso).
+Faça um programa que leia nome e peso de várias pessoas, guardando tudo em uma lista composta.
+No final, mostre: quantas pessoas foram cadastradas, as mais pesadas e as mais leves.
 """
-a = []
-b = []
-c = []
-p = 0 
-while True :
-    n = str(input("Digite um nome : ")),int(input("Digite um peso : "))
-    a.append(n)
+pessoas = []
+dados = []
+maior_peso = 0
+menor_peso = 0
 
-    if p == 0:
-        p+=1
-        b.append(n[1])
-        c.append(n[1])
+while True:
+    dados.append(input("Nome: ").strip())
+    dados.append(float(input("Peso (Kg): ")))
 
-    elif n[1] > b[0] :
-        b[0] = n[1]
+    if len(pessoas) == 0:
+        maior_peso = menor_peso = dados[1]
+    else:
+        if dados[1] > maior_peso:
+            maior_peso = dados[1]
+        if dados[1] < menor_peso:
+            menor_peso = dados[1]
 
-    elif n[1] < c[0] :
-        c[0] = n[1]
+    pessoas.append(dados[:])
+    dados.clear()
 
-    m = str(input("Deseja continuar?(S/N) ? : "))
-    if m.upper() == 'N': 
+    resp = input("Deseja continuar? [S/N] ").strip().upper()
+    if resp == "N":
         break
 
-print(f"Quantidade de cadastros : {len(a)}")
-print(f"O maior peso foi {b[0]}Kg. Peso de: ", end="")
-for p in a:
-    if p[1] == b[0]:
-        print(f"[{p[0]}] ", end="")
-print(f"\nO menor peso foi {c[0]}Kg. Peso de: ", end="")
-for p in a:
-    if p[1] == c[0]:
-        print(f"[{p[0]}] ", end="")
+print(f"\nAo todo você cadastrou {len(pessoas)} pessoas.")
+print(f"O maior peso foi de {maior_peso:.1f}Kg. Peso de: ", end="")
+for pessoa in pessoas:
+    if pessoa[1] == maior_peso:
+        print(f"[{pessoa[0]}] ", end="")
+
+print(f"\nO menor peso foi de {menor_peso:.1f}Kg. Peso de: ", end="")
+for pessoa in pessoas:
+    if pessoa[1] == menor_peso:
+        print(f"[{pessoa[0]}] ", end="")
 print()

@@ -1,8 +1,8 @@
 """
 014
-Escreva um programa que converta uma temperatura digitada em graus Celsius (°C) e a
-converta para graus Fahrenheit (°F).
-F= (9 x C)/5 + 32
+Escreva um programa que converta uma temperatura digitada em graus Celsius (°C)
+para graus Fahrenheit (°F).
 """
-n1 = float(input("Digite a temperatura em °C: "))
-print(f"A tempereatura de {n1} °C corresponde a {((n1*9)/5)+32:.2f}")
+celsius = float(input("Informe a temperatura em °C: "))
+fahrenheit = ((celsius * 9) / 5) + 32
+print(f"A temperatura de {celsius:.1f}°C corresponde a {fahrenheit:.2f}°F.")

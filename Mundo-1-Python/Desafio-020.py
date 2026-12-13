@@ -5,12 +5,12 @@ Faça um programa que leia o nome dos quatro alunos e mostre a ordem sorteada.
 """
 import random
 
-n1 = str(input("Primeiro aluno: "))
-n2 = str(input("Segundo aluno: "))
-n3 = str(input("Terceiro aluno: "))
-n4 = str(input("Quarto aluno: "))
+aluno1 = input("Primeiro aluno: ").strip()
+aluno2 = input("Segundo aluno: ").strip()
+aluno3 = input("Terceiro aluno: ").strip()
+aluno4 = input("Quarto aluno: ").strip()
 
-lista = [n1, n2, n3, n4]
+lista = [aluno1, aluno2, aluno3, aluno4]
 random.shuffle(lista)
 
 print(f"A ordem de apresentação será: {lista}")

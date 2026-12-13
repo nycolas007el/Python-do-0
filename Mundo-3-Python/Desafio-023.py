@@ -1,39 +1,45 @@
 """
 023
-Crie um programa que leia nome, sexo (M/F) e idade de várias pessoas, guardando os dados de cada pessoa 
-em um dicionário e todos os dicionários em uma lista (galera.append(pessoa.copy())).
-No final, mostre:
-
-Quantas pessoas foram cadastradas (len(galera)).
-A média de idade do grupo.
-Uma lista com todas as mulheres cadastradas.
-Uma lista com todas as pessoas com idade acima da média.
+Crie um programa que leia nome, sexo (M/F) e idade de várias pessoas, guardando cada pessoa em um
+dicionário e todos os dicionários em uma lista. Mostre o total de cadastros, a média de idade,
+as mulheres cadastradas e as pessoas com idade acima da média.
 """
+galera = []
+pessoa = {}
+soma_idades = 0
 
-l = []
-d = {}
-r = []
-t = []
-s = 0
-while True : 
-    d['nome'] = str(input("Digite o nome de uma pessoa : "))
-    d['sexo'] = str(input("Digite seu sexo (M/F) : ")).upper()
-    d['idade'] = int(input("Digite sua idade : "))
-    if d['sexo'] == 'F' :
-        r.append(d.copy())
-    s += d['idade']
-    l.append(d.copy())
-    d.clear()
-    c = str(input("deseja continuar (S/N)?")).upper()
-    if c == 'N' : 
+while True:
+    pessoa.clear()
+    pessoa["nome"] = input("Nome: ").strip()
+    while True:
+        pessoa["sexo"] = input("Sexo [M/F]: ").strip().upper()
+        if pessoa["sexo"] in ("M", "F"):
+            break
+        print("ERRO! Por favor, digite apenas M ou F.")
+    pessoa["idade"] = int(input("Idade: "))
+    soma_idades += pessoa["idade"]
+    galera.append(pessoa.copy())
+
+    while True:
+        resp = input("Deseja continuar? [S/N] ").strip().upper()
+        if resp in ("S", "N"):
+            break
+        print("ERRO! Responda apenas S ou N.")
+    if resp == "N":
         break
-p = s / len(l)
-print("-="*20)
-print(f"Quantidade de pessoas na lista : {len(l)}")
-print(f"Média de idade {p}")
-print(f"Lista com as mulheres : {r}")
-for pessoa in l :
-    if pessoa['idade'] > p : 
-        t.append(pessoa)
-print(f"Pessoas com idade acima da média : {t}")
-print("-="*20)
+
+media = soma_idades / len(galera)
+print("-=" * 20)
+print(f"Ao todo temos {len(galera)} pessoas cadastradas.")
+print(f"A média de idade é de {media:.2f} anos.")
+
+print("As mulheres cadastradas foram: ", end="")
+for p in galera:
+    if p["sexo"] == "F":
+        print(f"{p['nome']} ", end="")
+
+print("\nLista das pessoas que estão acima da média:")
+for p in galera:
+    if p["idade"] > media:
+        print(f"   nome = {p['nome']}; sexo = {p['sexo']}; idade = {p['idade']}")
+print("-=" * 20)

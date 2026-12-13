@@ -1,15 +1,19 @@
 """
 001
 Crie um programa que tenha uma tupla totalmente preenchida com uma contagem por extenso, de zero até
-vinte.
-Seu programa deverá ler um número pelo teclado (entre 0 e 20) e mostrá-lo por extenso.
+vinte. Leia um número pelo teclado (entre 0 e 20) e mostre-o por extenso.
 """
-n =True
-z = ["Zero","Um","Dois","Três","Quatro","Cinco","Seis","Sete","Oito","Nove","Dez","Onze","Doze","Treze","catorze","Quinze","Dezesseis","Dezessete","Dezoito","Dezenove","Vinte"]
-while n == True :
-    m = int(input("Digite um número entre 0 e 20 : "))
-    if m > 20 or m < 0:
-        print("Número inválido")
-    else : 
-        print(f"Você digitou o número : {z[m]}")
+contagem = (
+    "Zero", "Um", "Dois", "Três", "Quatro", "Cinco",
+    "Seis", "Sete", "Oito", "Nove", "Dez", "Onze",
+    "Doze", "Treze", "Quatorze", "Quinze", "Dezesseis",
+    "Dezessete", "Dezoito", "Dezenove", "Vinte",
+)
+
+while True:
+    numero = int(input("Digite um número entre 0 e 20: "))
+    if 0 <= numero <= 20:
         break
+    print("Número inválido. Tente novamente! ", end="")
+
+print(f"Você digitou o número {contagem[numero]}.")

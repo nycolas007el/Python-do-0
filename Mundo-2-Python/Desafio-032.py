@@ -2,31 +2,34 @@
 032
 Crie um programa que leia o nome e o preço de vários produtos.
 O programa deverá perguntar se o usuário vai continuar ([S/N]). No final, mostre:
-
-Qual é o total gasto na compra.
-Quantos produtos custam mais de R$ 1.000,00.
-Qual é o nome do produto mais barato.
+- Qual é o total gasto na compra.
+- Quantos produtos custam mais de R$ 1.000,00.
+- Qual é o nome do produto mais barato.
 """
-n = ''
+total_gasto = 0
+acima_1000 = 0
+menor_preco = 0
+produto_barato = ""
+cont = 0
 
-v = 1
-q1 = 0
-q2 = 0
-q3 = '',0
-while v > 0 :
-    n = str(input("Digite o nome do produto : ")) , float(input("Digite o preço do produto : "))
-    if v == 1 :
-        q3 = n
-    q1 +=n[1]
-    if n[1] > 1000 :
-        q2+=1
-    if n[1] < q3[1] :
-        q3 = n
+while True:
+    produto = input("Nome do produto: ").strip()
+    preco = float(input("Preço: R$ "))
+    cont += 1
+    total_gasto += preco
 
-    d = str(input("Deseja continuar (S/N)? ")).upper()
-    if(d == 'N') :
-        v = -1
-    else : 
-        print()
-    v+=1
-print(f"Total gasto : {q1}\nQuantidade de produtos mais caro que R$ 1.000,00 : {q2}\nO produto mais barato : {q3[0]}")
+    if preco > 1000:
+        acima_1000 += 1
+    if cont == 1 or preco < menor_preco:
+        menor_preco = preco
+        produto_barato = produto
+
+    resp = " "
+    while resp not in ("S", "N"):
+        resp = input("Quer continuar? [S/N] ").strip().upper()[0]
+    if resp == "N":
+        break
+
+print(f"\nO total da compra foi R$ {total_gasto:.2f}.")
+print(f"Temos {acima_1000} produtos custando mais de R$ 1.000,00.")
+print(f"O produto mais barato foi {produto_barato} que custa R$ {menor_preco:.2f}.")

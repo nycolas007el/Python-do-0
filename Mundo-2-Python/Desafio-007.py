@@ -1,23 +1,19 @@
 """
 007
 Refaça o Desafio 035 dos Triângulos, acrescentando o recurso de mostrar que tipo de
-triângulo será formado:
-
-Primeiro verifique se as três retas PODEM formar um triângulo (com a regra do Mundo 1);
-Se puderem formar, use um if/elif/else aninhado para classificar:
-EQUILÁTERO: r1 == r2 == r3
-ESCALENO: r1 != r2 and r2 != r3 and r1 != r3
-ISÓSCELES: se não for nenhum dos dois acima, só pode ser isósceles!
+triângulo será formado (EQUILÁTERO, ISÓSCELES ou ESCALENO).
 """
+reta1 = float(input("Primeiro segmento: "))
+reta2 = float(input("Segundo segmento: "))
+reta3 = float(input("Terceiro segmento: "))
 
-n1 = float(input("Digite o valor de uma reta : ")) 
-n2 = float(input("Digite o valor de outra reta : "))
-n3 = float(input("Digite o valor de mais uma reta : "))
-if n1 + n2 >= n3 and n3 + n1 >= n2 and n3 + n2 >= n1:
-    print("As retas podem formar um triangulo")
-if n1 == n2 == n3 :
-    print("Seu triângulo é equilátero")
-elif n1 != n2 and n1 != n3 and n2 != n3 :
-    print("Seu triângulo é escaleno")
-else :
-    print("Seu triângulo é isósceles")
+if reta1 + reta2 > reta3 and reta1 + reta3 > reta2 and reta2 + reta3 > reta1:
+    print("Os segmentos podem formar um triângulo: ", end="")
+    if reta1 == reta2 == reta3:
+        print("EQUILÁTERO!")
+    elif reta1 != reta2 and reta1 != reta3 and reta2 != reta3:
+        print("ESCALENO!")
+    else:
+        print("ISÓSCELES!")
+else:
+    print("Os segmentos NÃO PODEM formar um triângulo!")

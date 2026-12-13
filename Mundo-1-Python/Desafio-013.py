@@ -2,5 +2,6 @@
 013
 Faça um algoritmo que leia o salário de um funcionário e mostre seu novo salário, com 15% de aumento.
 """
-n1 = float(input("Digite seu salário "))
-print(f"Seu salário com o aumento é {n1*1.15:.2f}")
+salario = float(input("Qual é o salário do funcionário? R$ "))
+novo_salario = salario * 1.15
+print(f"Um funcionário que ganhava R$ {salario:.2f}, com 15% de aumento, passa a ganhar R$ {novo_salario:.2f}.")

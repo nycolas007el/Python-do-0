@@ -1,20 +1,14 @@
 """
 003
-Escreva um programa que leia dois números inteiros e compare-os, mostrando na tela uma mensagem:
-
-"O PRIMEIRO valor é maior"
-"O SEGUNDO valor é maior"
-"Não existe valor maior, os dois são IGUAIS"
+Escreva um programa que leia dois números inteiros e compare-os, informando qual é o maior
+ou se os dois valores são iguais.
 """
+num1 = int(input("Primeiro número: "))
+num2 = int(input("Segundo número: "))
 
-n1 = int(input("Digite um número : "))
-n2 = int(input("Digite outro número : "))
-
-if n1 > n2 :
-    print(f"O número maior é : {n1}")
-elif n2 > n1 :
-    print(f"O número maior é : {n2}")
-elif n1 == n2 :
-    print(f"Os números são iguais")
-else :
-    print("Ocorreu algum erro")
+if num1 > num2:
+    print("O PRIMEIRO valor é maior.")
+elif num2 > num1:
+    print("O SEGUNDO valor é maior.")
+else:
+    print("Não existe valor maior, os dois são IGUAIS.")

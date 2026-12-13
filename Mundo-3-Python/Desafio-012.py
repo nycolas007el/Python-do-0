@@ -1,23 +1,22 @@
 """
 012
-Crie um programa onde o usuário digite uma expressão qualquer que use parênteses (ex: ((a+b)*c) ou ((a+b)).
-Seu aplicativo deverá analisar se a expressão passada está com os parênteses abertos e fechados na ordem 
-correta!
+Crie um programa onde o usuário digite uma expressão qualquer que use parênteses.
+Seu aplicativo deverá analisar se os parênteses estão abertos e fechados na ordem correta.
 """
-
-n = str(input("Digite uma expressão : "))
+expressao = input("Digite uma expressão: ").strip()
 pilha = []
-for s in n : 
-    if s == '(' :
-        pilha.append('(')
-    elif s == ')' :
 
+for simb in expressao:
+    if simb == "(":
+        pilha.append("(")
+    elif simb == ")":
         if len(pilha) > 0:
             pilha.pop()
-        else :
-            pilha.append(')')
+        else:
+            pilha.append(")")
             break
-if len(pilha) == 0 :
-    print("Expressão valida")
-else :
-    print("Expressão não valida")
+
+if len(pilha) == 0:
+    print("Sua expressão está válida!")
+else:
+    print("Sua expressão está errada!")

@@ -3,9 +3,9 @@
 Desenvolva um programa que leia o primeiro termo e a razão de uma PA.
 No final, mostre os 10 primeiros termos dessa progressão.
 """
+primeiro = int(input("Primeiro termo da PA: "))
+razao = int(input("Razão da PA: "))
 
-n1 = int(input("Digite o primeiro termo da PA : "))
-n2 = int(input("Digite a razão da PA : "))
-
-for c in range(0, 10,1) :
-    print(n1+(c)*n2)
+for cont in range(0, 10):
+    print(primeiro + (cont * razao), end=" -> ")
+print("ACABOU!")

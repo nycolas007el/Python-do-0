@@ -3,5 +3,6 @@
 Crie um programa que leia quanto dinheiro em reais (R$) uma pessoa tem na carteira
 e mostre quantos dólares (US$) ela pode comprar.
 """
-n1 = float(input("Digite quanto você tem na carteira "))
-print(f"Você tem {n1:.2f}R$ e em dolar {n1/5:.2f}US$")
+reais = float(input("Quanto dinheiro você tem na carteira? R$ "))
+dolares = reais / 5.00
+print(f"Com R$ {reais:.2f} você pode comprar US$ {dolares:.2f}.")
