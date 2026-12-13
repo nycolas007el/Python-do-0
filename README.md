@@ -62,6 +62,8 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **022** | [`Mundo-3-Python/Desafio-022.py`](./Mundo-3-Python/Desafio-022.py) | Gerenciamento de jogador de futebol combinando lista de gols e soma total em dicionário. |
 | **023** | [`Mundo-3-Python/Desafio-023.py`](./Mundo-3-Python/Desafio-023.py) | Cadastro em lista de dicionários com análise demográfica (média, mulheres e acima da média). |
 | **024** | [`Mundo-3-Python/Desafio-024.py`](./Mundo-3-Python/Desafio-024.py) | Sistema completo de gerenciamento de vários jogadores com tabela alinhada e consulta individual. |
+| **025** | [`Mundo-3-Python/Desafio-025.py`](./Mundo-3-Python/Desafio-025.py) | Criação da função `area()` recebendo largura e comprimento para cálculo de terrenos. |
+| **026** | [`Mundo-3-Python/Desafio-026.py`](./Mundo-3-Python/Desafio-026.py) | Função `escreva()` com bordas dinâmicas adaptáveis ao tamanho da string. |
 
 ---
 
