@@ -26,8 +26,9 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 - **Mundo 3: Estruturas Compostas** 🚀 *(Em andamento)*
   - Tuplas (variáveis compostas imutáveis) ✅
   - Listas simples e compostas (`[ ]`) ✅
-  - Dicionários (`{ }`) 🚀
-  - Funções, Módulos e Tratamento de Erros
+  - Dicionários (`{ }`) ✅
+  - Funções (`def`) 🚀
+  - Módulos, Pacotes e Tratamento de Erros
 
 ---
 
@@ -60,6 +61,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **021** | [`Mundo-3-Python/Desafio-021.py`](./Mundo-3-Python/Desafio-021.py) | Cadastro de trabalhador com cálculo de idade atual e previsão de aposentadoria via `datetime`. |
 | **022** | [`Mundo-3-Python/Desafio-022.py`](./Mundo-3-Python/Desafio-022.py) | Gerenciamento de jogador de futebol combinando lista de gols e soma total em dicionário. |
 | **023** | [`Mundo-3-Python/Desafio-023.py`](./Mundo-3-Python/Desafio-023.py) | Cadastro em lista de dicionários com análise demográfica (média, mulheres e acima da média). |
+| **024** | [`Mundo-3-Python/Desafio-024.py`](./Mundo-3-Python/Desafio-024.py) | Sistema completo de gerenciamento de vários jogadores com tabela alinhada e consulta individual. |
 
 ---
 
