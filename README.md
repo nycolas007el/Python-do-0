@@ -66,6 +66,7 @@ Aqui compartilho a resolução de cada um dos desafios propostos, documentando a
 | **026** | [`Mundo-3-Python/Desafio-026.py`](./Mundo-3-Python/Desafio-026.py) | Função `escreva()` com bordas dinâmicas adaptáveis ao tamanho da string. |
 | **027** | [`Mundo-3-Python/Desafio-027.py`](./Mundo-3-Python/Desafio-027.py) | Função `contador()` para contagens crescentes, regressivas e personalizadas. |
 | **028** | [`Mundo-3-Python/Desafio-028.py`](./Mundo-3-Python/Desafio-028.py) | Função `maior()` com empacotamento de parâmetros (`*num`) e proteção para chamada vazia. |
+| **029** | [`Mundo-3-Python/Desafio-029.py`](./Mundo-3-Python/Desafio-029.py) | Integração entre funções `sorteia()` e `somaPar()` compartilhando lista mutável. |
 
 ---
 
